@@ -2,6 +2,10 @@
 "folders": [
 {
 "path": "."
+},
+{
+"name": ".venv",
+"path": "C:/VisualCode/.venv"
 }
 ],
 "settings": {}
